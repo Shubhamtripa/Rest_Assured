@@ -3,11 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="ddt.AddMultipleProjectUsingExcelTest">
+      <class name="authTest.DigestiveAuthTest">
         <methods>
           <include name="sampleTest"/>
         </methods>
-      </class> <!-- ddt.AddMultipleProjectUsingExcelTest -->
+      </class> <!-- authTest.DigestiveAuthTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

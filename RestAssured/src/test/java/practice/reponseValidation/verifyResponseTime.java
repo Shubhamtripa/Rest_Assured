@@ -1,5 +1,6 @@
 package practice.reponseValidation;
 
+import org.hamcrest.Matcher;
 import org.hamcrest.Matchers;
 import org.testng.annotations.Test;
 
@@ -28,6 +29,6 @@ public class verifyResponseTime {
 		res.then().assertThat().time(Matchers.greaterThan(300L));
 		
 		res.then().assertThat().time(Matchers.both(Matchers.lessThan(1000L)).and(Matchers.greaterThan(300L)));
-	}
-
+		
+	}	
 }

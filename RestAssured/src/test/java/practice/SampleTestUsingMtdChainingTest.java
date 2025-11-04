@@ -16,6 +16,7 @@ public void sampleGetReqTest() {
 	RestAssured.get("https://reqres.in/api/users").prettyPrint();
 	RestAssured
 	.given()
+	.when()
 	.then()
 	.log()
 	.all();
